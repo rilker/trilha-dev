@@ -37,7 +37,7 @@
 
 Prefere não instalar? Use a **[versão portátil](https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Portatil.exe)**. O instalador também recebe **atualizações automáticas**.
 
-<sub>Para conferir os arquivos (SHA-256):<br/>TrilhaDev-Instalador.exe: `d5c4127f76363b744fdeba496d0a9ed96eebeb8c161a6554269dd68ece0f4527`<br/>TrilhaDev-Portatil.exe: `31633e800c07629b32c318f197ca8bca74d9cbe548b01be6f35193f7deaf0bc7`</sub>
+<sub>Para conferir os arquivos (SHA-256):<br/>TrilhaDev-Instalador.exe: `95b198f7f640c8b9d302a23e0866579ceb113dc09c48b4527e49457d339d639d`<br/>TrilhaDev-Portatil.exe: `821ddc675bbc21088e9b07320c693eb5d10e3917a1dc90f7c47860f30b1b7045`</sub>
 
 ---
 
