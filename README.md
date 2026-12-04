@@ -5,13 +5,16 @@
 <h1 align="center">Trilha Dev</h1>
 
 <p align="center">
-  <b>Aprenda programação do zero até FullStack, com explicações simples.</b><br/>
-  Aulas · Perguntas e respostas · Prática dentro do programa · Projeto final
+  <b>Aprenda programação do zero até FullStack, e inglês do alfabeto às conversas.</b><br/>
+  Aulas · Perguntas e respostas · Prática dentro do programa · Curso de inglês · Projeto final
 </p>
 
 <p align="center">
-  <a href="https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Instalador-1.0.0.exe">
+  <a href="https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Instalador.exe">
     <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-f59e0b?style=for-the-badge" alt="Baixar o Trilha Dev" />
+  </a>
+  <a href="Tutorial-TrilhaDev.pdf">
+    <img src="https://img.shields.io/badge/Como%20usar-Tutorial%20em%20PDF-ef4444?style=for-the-badge" alt="Tutorial em PDF" />
   </a>
   <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
   <img src="https://img.shields.io/github/v/release/rilker/trilha-dev?style=for-the-badge&label=vers%C3%A3o&color=7c3aed" alt="Versão" />
@@ -26,15 +29,15 @@
 
 ## 📥 Como instalar
 
-**[Baixar o instalador do Trilha Dev](https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Instalador-1.0.0.exe)** (Windows 10 e 11, 7 dias grátis)
+**[Baixar o instalador do Trilha Dev](https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Instalador.exe)** (Windows 10 e 11, 7 dias grátis)
 
 1. Dê dois cliques no arquivo baixado.
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
 3. Clique em **Instalar**. O programa abre sozinho.
 
-Prefere não instalar? Use a **[versão portátil](https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Portatil-1.0.0.exe)**.
+Prefere não instalar? Use a **[versão portátil](https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Portatil.exe)**. O instalador também recebe **atualizações automáticas**.
 
-<sub>Para conferir os arquivos (SHA-256):<br/>TrilhaDev-Instalador-1.0.0.exe: `6feb41bed7908310be69e2b041e1a3c4863f21d409fc56ace6643d55f3c33023`<br/>TrilhaDev-Portatil-1.0.0.exe: `88b5d413db9c5a23a626d8da076ac7dd965619b8424b083a15c0aab7227965bb`</sub>
+<sub>Para conferir os arquivos (SHA-256):<br/>TrilhaDev-Instalador.exe: `d5c4127f76363b744fdeba496d0a9ed96eebeb8c161a6554269dd68ece0f4527`<br/>TrilhaDev-Portatil.exe: `31633e800c07629b32c318f197ca8bca74d9cbe548b01be6f35193f7deaf0bc7`</sub>
 
 ---
 
@@ -42,19 +45,28 @@ Prefere não instalar? Use a **[versão portátil](https://github.com/rilker/tri
 
 | | Recurso | Para que serve |
 |---|---|---|
-| 📚 | **Aulas** | 73 aulas em linguagem simples, com uma comparação do dia a dia e um exemplo: lógica, banco de dados, C#, API, Git, HTML, CSS, JavaScript, TypeScript e Angular. |
-| ❓ | **Perguntas e respostas** | Quiz de cada assunto, com a explicação do porquê de cada resposta. |
-| 🛠️ | **Praticar** | Escreva o código e execute: SQL, C#, JavaScript, HTML/CSS e Git. Os exercícios dizem se você acertou. |
-| 🏆 | **Projeto final** | Uma locadora de veículos: API em .NET e front-end em Angular, usando tudo o que você estudou. |
+| 📚 | **73 aulas** | Linguagem simples, com comparação do dia a dia, desenhos e exemplos: lógica, banco de dados, C#, API, Git, HTML, CSS, JavaScript, TypeScript e Angular. |
+| ❓ | **Perguntas e respostas** | Mais de 120 perguntas com explicação, teste final por assunto, desafio geral e revisão do que você errou. |
+| 🛠️ | **Praticar** | Escreva o código e execute: SQL, C#, JavaScript, HTML/CSS e Git, com cores e números de linha. Os exercícios dizem se você acertou. |
+| 🗣️ | **Inglês completo** | 34 unidades em 3 níveis, do alfabeto à conversa. As regras (como o S, ES, IES e HAS), mais de 100 verbos, diálogos e exercícios com **voz** lendo em inglês. |
+| 🏆 | **Projeto final** | Uma locadora de veículos: API em .NET e front-end em Angular, com passo a passo e certificado em PDF. |
 | 🔒 | **Seguro** | O código que você escreve roda no seu computador, em um ambiente separado do seu SQL Server e dos seus arquivos. |
+
+<p align="center">
+  <img src="assets/tela-ingles.png" width="820" alt="Curso de inglês do Trilha Dev" />
+</p>
 
 <p align="center">
   <img src="assets/tela-praticar.png" width="820" alt="Prática de SQL no Trilha Dev" />
 </p>
 
-> Para praticar C#, Git e SQL é preciso ter o **.NET SDK**, o **Git** e o **SQL Server Express LocalDB** instalados. Aulas, perguntas, HTML e JavaScript funcionam sem nada disso.
+> Para praticar C#, Git e SQL é preciso ter o **.NET SDK**, o **Git** e o **SQL Server Express LocalDB** instalados. Para ouvir o inglês, o Windows precisa ter uma **voz em inglês** (o programa mostra como instalar). Aulas, perguntas, HTML e JavaScript funcionam sem nada disso.
 
 ---
+
+## 📖 Como usar
+
+Veja o **[tutorial em PDF](Tutorial-TrilhaDev.pdf)** com o passo a passo e imagens de cada tela: aulas, perguntas, prática, inglês, projeto, licença e as dúvidas mais comuns.
 
 ## 💳 Planos
 
