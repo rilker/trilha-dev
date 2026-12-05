@@ -5,8 +5,8 @@
 <h1 align="center">Trilha Dev</h1>
 
 <p align="center">
-  <b>Aprenda programação do zero até FullStack, e inglês do alfabeto às conversas.</b><br/>
-  Aulas · Perguntas e respostas · Prática dentro do programa · Curso de inglês · Projeto final
+  <b>Aprenda programação do zero até FullStack, em português e com explicações simples.</b><br/>
+  Aulas · Perguntas e respostas · Prática dentro do programa
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
 
 Prefere não instalar? Use a **[versão portátil](https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Portatil.exe)**. O instalador também recebe **atualizações automáticas**.
 
-<sub>Para conferir os arquivos (SHA-256):<br/>TrilhaDev-Instalador.exe: `0f1c44e3eb355c25362b8d09990d99b0b1fed2f59af128eee5e5cc98d3d839ef`<br/>TrilhaDev-Portatil.exe: `f04f182373ee2b5e1e823b9341bbc4ef4c4d39a33045ef3dbc3b28cd2ca689a7`</sub>
+<sub>Para conferir os arquivos (SHA-256):<br/>TrilhaDev-Instalador.exe: `4d4f7ddffd9a56012056bb61cb46bd0ef5c955b751dc01080986e85065586eeb`<br/>TrilhaDev-Portatil.exe: `4a8cb49021dcbf7711dc2230d0c7f9e429b1ff3db48bdbe1f5c53ca58723dbcb`</sub>
 
 ---
 
@@ -45,28 +45,22 @@ Prefere não instalar? Use a **[versão portátil](https://github.com/rilker/tri
 
 | | Recurso | Para que serve |
 |---|---|---|
-| 📚 | **73 aulas** | Linguagem simples, com comparação do dia a dia, desenhos e exemplos: lógica, banco de dados, C#, API, Git, HTML, CSS, JavaScript, TypeScript e Angular. |
+| 📚 | **73 aulas** | Linguagem simples, com comparação do dia a dia, desenhos e **exemplos de código coloridos**: lógica, banco de dados, C#, API, Git, HTML, CSS, JavaScript, TypeScript e Angular. |
 | ❓ | **Perguntas e respostas** | Mais de 120 perguntas com explicação, teste final por assunto, desafio geral e revisão do que você errou. |
 | 🛠️ | **Praticar** | Escreva o código e execute: SQL, C#, JavaScript, HTML/CSS e Git, com cores e números de linha. Os exercícios dizem se você acertou. |
-| 🗣️ | **Inglês completo** | 34 unidades em 3 níveis, do alfabeto à conversa. As regras (como o S, ES, IES e HAS), mais de 100 verbos, diálogos e exercícios com **voz** lendo em inglês. |
-| 🏆 | **Projeto final** | Uma locadora de veículos: API em .NET e front-end em Angular, com passo a passo e certificado em PDF. |
 | 🔒 | **Seguro** | O código que você escreve roda no seu computador, em um ambiente separado do seu SQL Server e dos seus arquivos. |
-
-<p align="center">
-  <img src="assets/tela-ingles.png" width="820" alt="Curso de inglês do Trilha Dev" />
-</p>
 
 <p align="center">
   <img src="assets/tela-praticar.png" width="820" alt="Prática de SQL no Trilha Dev" />
 </p>
 
-> Para praticar C#, Git e SQL é preciso ter o **.NET SDK**, o **Git** e o **SQL Server Express LocalDB** instalados. Para ouvir o inglês, o Windows precisa ter uma **voz em inglês** (o programa mostra como instalar). Aulas, perguntas, HTML e JavaScript funcionam sem nada disso.
+> Para praticar C#, Git e SQL é preciso ter o **.NET SDK**, o **Git** e o **SQL Server Express LocalDB** instalados. Aulas, perguntas, HTML e JavaScript funcionam sem nada disso.
 
 ---
 
 ## 📖 Como usar
 
-Veja o **[tutorial em PDF](Tutorial-TrilhaDev.pdf)** com o passo a passo e imagens de cada tela: aulas, perguntas, prática, inglês, projeto, licença e as dúvidas mais comuns.
+Veja o **[tutorial em PDF](Tutorial-TrilhaDev.pdf)** com o passo a passo e imagens de cada tela: aulas, perguntas, prática, licença e as dúvidas mais comuns.
 
 ## 💳 Planos
 
@@ -76,4 +70,8 @@ Veja o **[tutorial em PDF](Tutorial-TrilhaDev.pdf)** com o passo a passo e image
 | **Mensal** (30 dias) | R$ 20,00 |
 | **Vitalícia** | R$ 100,00 |
 
-Para comprar, abra o Trilha Dev → aba **Licença** → escolha o plano. O WhatsApp abre com o pedido pronto.
+Para comprar, abra o Trilha Dev → aba **Licença** → clique no plano. O WhatsApp abre direto, com o pedido pronto.
+
+<p align="center">
+  <img src="assets/tela-licenca.png" width="820" alt="Planos na aba Licença do Trilha Dev" />
+</p>
