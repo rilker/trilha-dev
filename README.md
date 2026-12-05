@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo-trilhadev.png?v=1.2.0.1" width="110" alt="Trilha Dev" />
+  <img src="assets/logo-trilhadev.png?v=1.3.0" width="110" alt="Trilha Dev" />
 </p>
 
 <h1 align="center">Trilha Dev</h1>
@@ -17,12 +17,12 @@
     <img src="https://img.shields.io/badge/Como%20usar-Tutorial%20em%20PDF-ef4444?style=for-the-badge" alt="Tutorial em PDF" />
   </a>
   <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
-  <img src="https://img.shields.io/github/v/release/rilker/trilha-dev?style=for-the-badge&label=vers%C3%A3o&color=7c3aed&v=1.2.0.1" alt="Versão" />
-  <img src="https://img.shields.io/github/downloads/rilker/trilha-dev/total?style=for-the-badge&label=downloads&color=f59e0b&v=1.2.0.1" alt="Downloads" />
+  <img src="https://img.shields.io/github/v/release/rilker/trilha-dev?style=for-the-badge&label=vers%C3%A3o&color=7c3aed&v=1.3.0" alt="Versão" />
+  <img src="https://img.shields.io/github/downloads/rilker/trilha-dev/total?style=for-the-badge&label=downloads&color=f59e0b&v=1.3.0" alt="Downloads" />
 </p>
 
 <p align="center">
-  <img src="assets/tela-aulas.png?v=1.2.0.1" width="820" alt="Aulas do Trilha Dev" />
+  <img src="assets/tela-aulas.png?v=1.3.0" width="820" alt="Aulas do Trilha Dev" />
 </p>
 
 ---
@@ -37,7 +37,7 @@
 
 Prefere não instalar? Use a **[versão portátil](https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Portatil.exe)**. O instalador também recebe **atualizações automáticas**.
 
-<sub>Para conferir os arquivos (SHA-256):<br/>TrilhaDev-Instalador.exe: `4d4f7ddffd9a56012056bb61cb46bd0ef5c955b751dc01080986e85065586eeb`<br/>TrilhaDev-Portatil.exe: `4a8cb49021dcbf7711dc2230d0c7f9e429b1ff3db48bdbe1f5c53ca58723dbcb`</sub>
+<sub>Para conferir os arquivos (SHA-256):<br/>TrilhaDev-Instalador.exe: `370baf76134402a88110c20e0f24964a518ff9937233304c6a8469b4d13a074c`<br/>TrilhaDev-Portatil.exe: `69cc137234465cd8e3eb41e057885949cd1290e1284c1dd363e2815a1ce7f709`</sub>
 
 ---
 
@@ -46,12 +46,21 @@ Prefere não instalar? Use a **[versão portátil](https://github.com/rilker/tri
 | | Recurso | Para que serve |
 |---|---|---|
 | 📚 | **73 aulas** | Linguagem simples, com comparação do dia a dia, desenhos e **exemplos de código coloridos**: lógica, banco de dados, C#, API, Git, HTML, CSS, JavaScript, TypeScript e Angular. |
-| ❓ | **Perguntas e respostas** | Mais de 120 perguntas com explicação, teste final por assunto, desafio geral e revisão do que você errou. |
-| 🛠️ | **Praticar** | Escreva o código e execute: SQL, C#, JavaScript, HTML/CSS e Git, com cores e números de linha. Os exercícios dizem se você acertou. |
+| ❓ | **Perguntas no estilo jogo** | Mais de 120 perguntas com explicação, som de acerto e de erro, barra de progresso, sequência de acertos e XP. Teste por assunto, desafio geral e revisão do que você errou. |
+| 🛠️ | **Cerca de 190 exercícios** | Escreva o código e execute dentro do programa: 51 de SQL (com um banco de treino de 7 tabelas), 53 de C#, 58 de JavaScript e TypeScript e 29 de HTML, CSS e DOM. Os exercícios dizem se você acertou. |
+| 💡 | **Resposta e Copiar** | Todo exercício tem a resposta, com os botões **Copiar** e **Usar esta resposta**. Todo código das aulas também tem o botão Copiar. |
 | 🔒 | **Seguro** | O código que você escreve roda no seu computador, em um ambiente separado do seu SQL Server e dos seus arquivos. |
 
 <p align="center">
-  <img src="assets/tela-praticar.png?v=1.2.0.1" width="820" alt="Prática de SQL no Trilha Dev" />
+  <img src="assets/tela-praticar.png?v=1.3.0" width="820" alt="Prática de SQL no Trilha Dev" />
+</p>
+
+<p align="center">
+  <img src="assets/tela-resposta.png?v=1.3.0" width="820" alt="Resposta com os botões Copiar e Usar esta resposta" />
+</p>
+
+<p align="center">
+  <img src="assets/tela-perguntas.png?v=1.3.0" width="820" alt="Perguntas no estilo jogo, com XP e progresso" />
 </p>
 
 > Para praticar C#, Git e SQL é preciso ter o **.NET SDK**, o **Git** e o **SQL Server Express LocalDB** instalados. Aulas, perguntas, HTML e JavaScript funcionam sem nada disso.
@@ -73,5 +82,5 @@ Veja o **[tutorial em PDF](Tutorial-TrilhaDev.pdf)** com o passo a passo e image
 Para comprar, abra o Trilha Dev → aba **Licença** → clique no plano. O WhatsApp abre direto, com o pedido pronto.
 
 <p align="center">
-  <img src="assets/tela-licenca.png?v=1.2.0.1" width="820" alt="Planos na aba Licença do Trilha Dev" />
+  <img src="assets/tela-licenca.png?v=1.3.0" width="820" alt="Planos na aba Licença do Trilha Dev" />
 </p>
