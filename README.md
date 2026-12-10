@@ -29,6 +29,11 @@
 
 ## 📥 Como instalar
 
+<p>
+  <a href="https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Instalador.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Baixar%20o%20instalador-Windows%2010%20e%2011-0b5fd3?style=for-the-badge" alt="Baixar o instalador" /></a>
+  <a href="https://github.com/rilker/trilha-dev/releases"><img src="https://img.shields.io/github/downloads/rilker/trilha-dev/total?style=flat&label=Downloads&color=4c8eda&cacheSeconds=300" alt="Downloads" /></a>
+</p>
+
 **[Baixar o instalador do Trilha Dev](https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Instalador.exe)** (Windows 10 e 11, 7 dias grátis)
 
 1. Dê dois cliques no arquivo baixado.
